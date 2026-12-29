@@ -1,9 +1,9 @@
 {
   "version": "1.0.4",
   "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.4/HumanStudio_V1.0.4_Windows_x64.zip",
-  "sha256": "8faa01e5533a349e8a36ede7cedaf67ad45678f0f58ab8a458b4514b1a9d83a4",
-  "sizeBytes": 58858768,
-  "releaseDate": "2026-12-29T09:32:22Z",
-  "releaseNotes": "Human Studio V1.0.4 Hotfix \u2014 Anchor & Pivot Lock across Fast (4226 verts), Balanced (9022 verts), and Full 360\u00b0 (13674 verts) via canonical 128-row world-Y-smoothed spine & zero grid-dependent Laplacian drift (crownPole/botCapCenter drift 0.0000, headCenter 0.0036, neckPivot 0.0020, jawChin 0.0125); Side Profile & Jaw fix with dilated/smoothed depthField, normalized zone masks, C-infinity front-back blend, rounded occiput, natural neck/torso depth, and anti-penetration clamp (maxFrontBehindMid=0, openEdges=0, nonManifold=0, degen=0); Seamless hair/nape/collar wrap with 3x softer feathers, unified height baseline, smooth back-torso cosine match, pole roughness ease, and identical mesh/UV across 3D Bust, Clay & PBR .GLB export (no new UI added).",
-  "signature": "algLWcJCYx0IDWw9Xq5yiAanHwC29rQJaGwULMWvQqmH7JqLH2NgEwbE96kzK524cdBYCzINtyylu4LqrzDuTzrhtE1shabMyYUV2KilAwYRLOZTGbrNemH4KQlN51tvam9DBm6sHaWLxsa7r50QpUEaOOb+R5dPfSpsgwC31sziyAfIcxRoGvM3hFwCVedBS9oPenj1M2pp+E638leKOz9dshfZpJR4TuHyYWyCVwDHsCa2cxySUkYQrJJBh5PKMmIvfm6qU7zz7JGmp4AKwztO6DfoSoN8lc6HRnhcJWHwggHRdnSq9K23ovM8796QSsC+e+iqNPLPjOjtOjVxbA=="
+  "sha256": "f9c9912ed929c404c8ca9194f8d473968c57bcefd8e9b7a0617a504b64a2ad99",
+  "sizeBytes": 58879174,
+  "releaseDate": "2026-12-29T10:31:35Z",
+  "releaseNotes": "Human Studio V1.0.4 (Technical Spec Hotfix) \u2014 Full AVATAR_CONFIG (X/Y/Z, identityLock, yawMin/Max -180..180, damping 0.08, Head limits \u00b160/\u00b125/\u00b120, Jaw max 25\u00b0, referenceAngles [0,45,-45,90,-90,180]); rigged SkinnedHumanMesh + Skeleton (ChestBone->NeckBone->HeadBone->{JawBone,Left/RightEyeBone,Left/RightEarAnchor,HairAnchor}) with valid inverse bind matrices; closed scalp HairScalpMesh (0.002m offset, dedicated rear UV, reconstructed/estimated, smooth rim tuck); neck (10) & shoulder (8) transition rings (maxInf=3<=4, weightErr=0, lower-jaw only JawBone weighting); rounded anatomical base + smoothstep bottom 10% alpha fade (glTF alphaMode BLEND); all 15 required face-viewer.js functions implemented; verified 6-angle screenshots & rigged PBR GLB export.",
+  "signature": "IJ8qbMigwW1FxU7FZiqm9JwIaG6LQcvv0Yw4zkmwaGD/mogFQG9QCDpmk6gq2Ib9bUmVl/lySP1YhYm0G/3+KHyd5BzSCWpPbSvpjI51joEoytHI2fuqGWcF40z4vwdW0steiOBLADRlG1z0kv4GSqGak4AaqmzbNL8hpJXGuKY6jMrFuGByGGPDepsWuG9p3MbESoxN1QNiBRfl9TE3JWu4mGChTsPrRviRvcspTLraQV9ciOdjGKW/l4cVc73b6zMzIX+RD/ZsRgpBvrvPbVg2PHbO9VVu0bW97iwoancOxZAMgT/k2doKw1FsWtTsGEWWNtVhU8OK+SvTr5jesQ=="
 }
