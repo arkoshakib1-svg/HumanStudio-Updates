@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.2/HumanStudio_V1.0.2_Windows_x64.zip",
-  "sha256": "b7a23a94ce7697c3d0b860d965cc51136dec2335517217e9c5b291626dd40fef",
-  "sizeBytes": 58848767,
-  "releaseDate": "2026-12-29T05:47:41Z",
-  "releaseNotes": "Human Studio V1.0.2 \u2014 Realistic 3D Bust back side: anatomical occiput/nape/neck/scapulae rear volume, portrait-adaptive hair/skin/clothing PBR atlases (Color, Tangent-Space Normal, Roughness), seamless 360\u00b0 crown whorl with layered hair strands, curved ribbed back collar wrapping cleanly over outer shoulders, balanced 360\u00b0 studio rim/rear-key/rear-fill lighting, outward normals across 3D Bust, Clay & GLB export, and semantic version bump to 1.0.2.",
-  "signature": "idc+AUL66gTD7RFUi2zqdYd2JbBhspnbJmoqZ5NdjDAJ3X6svqyhSSFuyHS3MkU67zbMh+hn5dAoZhJhwJXTyq9MytXyMMfhrtBhq8xTYdsQ/eWvVmo7gHvxCez5e456OYiaZIcY4ECdGI95L3JmFEQsLu626fOmMuV3Q6YZBTqn4XN4+65nGcnPq+J0Yqp2ceonGjZiE6o8+aLr1m9bKdtMFoCIYmAenhPmFATILimYtx9JS56nCgBcqOBqZ1lGF40quzJu30aGBpQZPF/4A8470NTv0gSy8JkgzQZDtqedxT4M+FXidGFr6AH4vJiWVZm0a+kKGGr+RBvpFmaraA=="
+  "version": "1.0.3",
+  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.3/HumanStudio_V1.0.3_Windows_x64.zip",
+  "sha256": "aa3312d4eba4ff0b6d27c43996eaef22dbd73c23777e055708e1d9d1d2d0229d",
+  "sizeBytes": 58850183,
+  "releaseDate": "2026-12-29T06:35:03Z",
+  "releaseNotes": "Human Studio V1.0.3 \u2014 Full 360\u00b0 seamless watertight avatar bust: replaced 2-sheet cutout with single continuous cylindrical-to-spherical manifold (0 open edges, unit outward normals), unified 960x512 360\u00b0 wrap PBR atlases (Color, periodic Normal, Roughness) with feather-blended front-photo face/ears/neck/collar into layered hair flow & crown whorl, soft ambient + dual rim lighting, shared UV/normal across 3D Bust, Clay & GLB export, and version bump to 1.0.3.",
+  "signature": "aHghbku/aoBBUXk0F72GuV+LxhuwxB86sF6PuenRSpiiSPAsn+3lsNVtNfN3w7t3TkJurBEtTePxnXctNqGy+XTfkIQ9DwLwn1WYy4/BB60uNRizfSTXermVQ1RNRH3VWf+VQpRia3h+q2EErM6VvK+WWrL3yDQBK6h0aN9PpF3diJ23U6LtQH5naBS6lJwY8lyfv72FJEyAIe9mpKvxf+9W/i+J5qcZx/fbCHbO+QGN86EUdYoyGKN86k7pKWNDRSfEghtTwowhtAoE0gWDG8b9oYsMt4N0KhLr8JljGSfN7RJnsy2OaURWt94eOalx2W5swVxBC0AFKDfUxxLL8g=="
 }
