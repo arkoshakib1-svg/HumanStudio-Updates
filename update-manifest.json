@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.0/HumanStudio_V1.0_Windows_x64.zip",
+  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.0/HumanStudio_V1.0_Windows_x64_3.zip",
   "sha256": "329717c94237e25bad8beb687a479930ca09ed047bddfe22627e8cbda367a046",
   "sizeBytes": 58872764,
-  "releaseDate": "2026-12-29T03:48:15Z",
+  "releaseDate": "2026-12-29T04:19:46Z",
   "releaseNotes": "Human Studio V1.0.0 \u2014 Fixed 3D Bust (normalized Z-depth, 0\u00b0 initial pitch, smooth shoulder contour, closed soft back-shell & bottom cap, recomputed hair/nape/clothing UV atlas and outward normals), Crystal Glass UI, live looping MP4 background, MODNet background removal, and RSA-2048 signed auto-update system.",
-  "signature": "oUpmNJqtVsvGol1ZktGlCAptzz/0JfS4vhVtKxdUS+lc+CMNYiw8qAqLqYsAc0OzqbJsiXUIbDhoh8B/tAeICDSPU07Ukq16qfYMuaEWG6DZ8Nr3i1egcCQDLOjHFyTSvPDVN91GyYLY37iOPxudr0bx+C/0wrrd7ITIZak5J4iSUWqFUc2n0ie27BESVxaKtXsjj2ia88uiZhhW3Jbyx0FOS0yHk6SckSDFUrMpyBxxS6cPZlC5/eNa+rdTzuuuqcPebjk/LTl6ObDyKPcuVwn3upBZzrmr6cLVhnoq6AefKse7MbFpnLyns5Sboa+ou7jF91KJALrudicn/F3hJQ=="
+  "signature": "Q2ljQgK8bZoSkL4f2MI4W6OhU0JQt+G5mdAGYN2imYCazY8uZKckquzl6FZmsTLr4slbk9h5JTQ0MsanvEBCi4vJgSWWLfN4L02iv/nOU/P/ggOGJ15jjc2O2Y0gaB21yJYM2wojfKUf+jz9wcjkKyRI+IIo7cTJDZ/7yyQDfoYOFOlceUJoDvkQaqXfEY2T233Vd5QvHpIfTokTBgUVtDjie5ACrsfvT/b/2kgDoItjjMcZFwIMPhOuU8gJ6VEvg5dkTN4X9v6b/kauGQ0tkDu26G1aypRaWA3Ry/7itSSkN0mu650kpYFlxhz+uH9zmOzzXJP1V3iOQNmrV+zkXA=="
 }
