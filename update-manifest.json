@@ -1,9 +1,9 @@
 {
   "version": "1.0.3",
   "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.3/HumanStudio_V1.0.3_Windows_x64.zip",
-  "sha256": "aa3312d4eba4ff0b6d27c43996eaef22dbd73c23777e055708e1d9d1d2d0229d",
-  "sizeBytes": 58850183,
-  "releaseDate": "2026-12-29T06:35:03Z",
-  "releaseNotes": "Human Studio V1.0.3 \u2014 Full 360\u00b0 seamless watertight avatar bust: replaced 2-sheet cutout with single continuous cylindrical-to-spherical manifold (0 open edges, unit outward normals), unified 960x512 360\u00b0 wrap PBR atlases (Color, periodic Normal, Roughness) with feather-blended front-photo face/ears/neck/collar into layered hair flow & crown whorl, soft ambient + dual rim lighting, shared UV/normal across 3D Bust, Clay & GLB export, and version bump to 1.0.3.",
-  "signature": "aHghbku/aoBBUXk0F72GuV+LxhuwxB86sF6PuenRSpiiSPAsn+3lsNVtNfN3w7t3TkJurBEtTePxnXctNqGy+XTfkIQ9DwLwn1WYy4/BB60uNRizfSTXermVQ1RNRH3VWf+VQpRia3h+q2EErM6VvK+WWrL3yDQBK6h0aN9PpF3diJ23U6LtQH5naBS6lJwY8lyfv72FJEyAIe9mpKvxf+9W/i+J5qcZx/fbCHbO+QGN86EUdYoyGKN86k7pKWNDRSfEghtTwowhtAoE0gWDG8b9oYsMt4N0KhLr8JljGSfN7RJnsy2OaURWt94eOalx2W5swVxBC0AFKDfUxxLL8g=="
+  "sha256": "8b5a4f4670af8282384fd144ce010cbbc53a9e8f547b24f2f4f6fa38fe781419",
+  "sizeBytes": 58855215,
+  "releaseDate": "2026-12-29T07:13:01Z",
+  "releaseNotes": "Human Studio V1.0.3 \u2014 Added 3D Bust Back Quality / Mode (Fast / Balanced / Full 360\u00b0) with localStorage persistence synced between 3D Bust panel and Settings; Fast (512\u00d7256 atlas, 4226 verts, fastest orbit), Balanced default (960\u00d7512 PBR normal/rim & smooth shoulder/neck blend, 9022 verts), Full 360\u00b0 (1280\u00d7640 PBR, 13674 verts, full hair/nape/collar detail & full PBR .GLB textures); added 4-thread CPU cap and bounded single-slot ONNX/YuNet session caching for 8GB RAM.",
+  "signature": "cvDjNDfQgF1yZ1orSW5FE0309SX3ekb8aCP6cHEorXwsFWo2hG0X5yorS6tmwVxVie4mccGl3of/IFbjJrcoh9elVBq6tjVdqrvjaFH0s2jxIUk1PAabuu6Ixfep77N7eFgn8cVQeOobbVVD+X7GqaTxwKPFX6M3bJ8HXoVxlUH1yKIJYED7Usq4IW181/hu77Dgcsa18qJEeOw6Ve6gkGf/HjJyLteW5OjmIyCfH/99IXnMsxKs6N0M50tPB+7VGi95YTXvPmeUYZnlFtbfsciSzsdCZhWQtkazTkm0DEqhRRa9m8h3ZQ8pVMOZOQU5oEsXw8dmbNQwLWBwgPx7mg=="
 }
