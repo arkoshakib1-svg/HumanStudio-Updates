@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.1/HumanStudio_V1.0.1_Windows_x64.zip",
-  "sha256": "ccfba6aa923653691da190f4ba044d91653332cc594b383b5f28a53b7e975499",
-  "sizeBytes": 58872787,
-  "releaseDate": "2026-12-29T04:38:22Z",
-  "releaseNotes": "Human Studio V1.0.1 \u2014 Semantic version bump to 1.0.1 across app, updater, manifest, and UI; includes fixed 3D Bust (normalized Z-depth, 0\u00b0 initial pitch, smooth shoulders, closed soft back-shell & bottom cap, recomputed hair/nape/clothing UV atlas and outward normals).",
-  "signature": "D5hpzCCHcpaM/XSAZAMAPwL/CvOV/CZRW7QJ+TQIwo0pIsEORPdmExfbgJHLQ/ld10J+3dp+xY6/6BSqvoldGfdUhloTM2lEqngNuknCMl/D2sAJmf0IAVeurCKKjletoHPNI+npT5x2K3QIHfyX/WE97VzSO4k0iehIR64h3LWhtyAgoN2YBVte9WVHo5U4VvWTZ8Vy5jhUiIdecJnohGs1TCXiUvTJWxushhxhlxZk94S6ZQTcGZn0tGAxnnm1AdQGZq/TIPyd0Aku3e218JSNiVdL44N3em6YFkC5FtozcALhVJmZ3d4iSLd8YNU4XBXG/+2yRVhyHzBYLxfeUw=="
+  "version": "1.0.2",
+  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.2/HumanStudio_V1.0.2_Windows_x64.zip",
+  "sha256": "b7a23a94ce7697c3d0b860d965cc51136dec2335517217e9c5b291626dd40fef",
+  "sizeBytes": 58848767,
+  "releaseDate": "2026-12-29T05:47:41Z",
+  "releaseNotes": "Human Studio V1.0.2 \u2014 Realistic 3D Bust back side: anatomical occiput/nape/neck/scapulae rear volume, portrait-adaptive hair/skin/clothing PBR atlases (Color, Tangent-Space Normal, Roughness), seamless 360\u00b0 crown whorl with layered hair strands, curved ribbed back collar wrapping cleanly over outer shoulders, balanced 360\u00b0 studio rim/rear-key/rear-fill lighting, outward normals across 3D Bust, Clay & GLB export, and semantic version bump to 1.0.2.",
+  "signature": "idc+AUL66gTD7RFUi2zqdYd2JbBhspnbJmoqZ5NdjDAJ3X6svqyhSSFuyHS3MkU67zbMh+hn5dAoZhJhwJXTyq9MytXyMMfhrtBhq8xTYdsQ/eWvVmo7gHvxCez5e456OYiaZIcY4ECdGI95L3JmFEQsLu626fOmMuV3Q6YZBTqn4XN4+65nGcnPq+J0Yqp2ceonGjZiE6o8+aLr1m9bKdtMFoCIYmAenhPmFATILimYtx9JS56nCgBcqOBqZ1lGF40quzJu30aGBpQZPF/4A8470NTv0gSy8JkgzQZDtqedxT4M+FXidGFr6AH4vJiWVZm0a+kKGGr+RBvpFmaraA=="
 }
