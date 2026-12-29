@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
-  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.3/HumanStudio_V1.0.3_Windows_x64.zip",
-  "sha256": "34e9c409ad9c0db54d999e5ad1bbd84681c3dacfa4480619f311b416491cb016",
-  "sizeBytes": 58856811,
-  "releaseDate": "2026-12-29T08:18:41Z",
-  "releaseNotes": "Human Studio V1.0.3 \u2014 Minimal 4-card Home (Passport Studio, 3D Bust V1.0.3, Export .GLB/PNG, Updates & Settings) with synced Back Quality switch (Fast / Balanced / Full 360\u00b0, default Balanced, localStorage); continuous watertight 360\u00b0 3D bust (openEdges=0, degenerateTris=0, outward signed volume, spherical crown & flat bottom cap); PBR normal/roughness parity on Clay and forced PBR baseColor/normal/roughness .GLB export in Balanced/Full 360\u00b0; Full 360\u00b0 DPR capped at 1.5 and ONNX 4-thread / single-slot cache safety for ~7 GB RAM.",
-  "signature": "U5LCK7dfC1kdL76HVTb4xM454RewgCl5wjJlZHdU8iB0jjICW+b6GOEdkFSKTbblpvwSkye68hO/4qlkYBnwTT0gnkq9AjNxki5+9iJjM4osj6r5JdrtW5M3lkQJnmtR6CFu/K7h25UO3QAWRlQLXxAhhLdtB5yp/c8ciVhJ8x/YJTwntzi+HMW9h0NBrZwq64SYlxd7GqKQS0RCZVUS7M7CUCTxH4qHlDCG7iWZ3vMdKO9tYe8N9JlDH1oqxIEoFy/4inswx3sse+gMg9LikJa/Piq0GE0t0REbKnz3F48rBiGdqeEwr6mq0oCOc6wJpQeYsedyRo+4Z7zOv4wQeA=="
+  "version": "1.0.4",
+  "downloadUrl": "https://github.com/arkoshakib1-svg/HumanStudio-Updates/releases/download/v1.0.4/HumanStudio_V1.0.4_Windows_x64.zip",
+  "sha256": "8faa01e5533a349e8a36ede7cedaf67ad45678f0f58ab8a458b4514b1a9d83a4",
+  "sizeBytes": 58858768,
+  "releaseDate": "2026-12-29T09:32:22Z",
+  "releaseNotes": "Human Studio V1.0.4 Hotfix \u2014 Anchor & Pivot Lock across Fast (4226 verts), Balanced (9022 verts), and Full 360\u00b0 (13674 verts) via canonical 128-row world-Y-smoothed spine & zero grid-dependent Laplacian drift (crownPole/botCapCenter drift 0.0000, headCenter 0.0036, neckPivot 0.0020, jawChin 0.0125); Side Profile & Jaw fix with dilated/smoothed depthField, normalized zone masks, C-infinity front-back blend, rounded occiput, natural neck/torso depth, and anti-penetration clamp (maxFrontBehindMid=0, openEdges=0, nonManifold=0, degen=0); Seamless hair/nape/collar wrap with 3x softer feathers, unified height baseline, smooth back-torso cosine match, pole roughness ease, and identical mesh/UV across 3D Bust, Clay & PBR .GLB export (no new UI added).",
+  "signature": "algLWcJCYx0IDWw9Xq5yiAanHwC29rQJaGwULMWvQqmH7JqLH2NgEwbE96kzK524cdBYCzINtyylu4LqrzDuTzrhtE1shabMyYUV2KilAwYRLOZTGbrNemH4KQlN51tvam9DBm6sHaWLxsa7r50QpUEaOOb+R5dPfSpsgwC31sziyAfIcxRoGvM3hFwCVedBS9oPenj1M2pp+E638leKOz9dshfZpJR4TuHyYWyCVwDHsCa2cxySUkYQrJJBh5PKMmIvfm6qU7zz7JGmp4AKwztO6DfoSoN8lc6HRnhcJWHwggHRdnSq9K23ovM8796QSsC+e+iqNPLPjOjtOjVxbA=="
 }
